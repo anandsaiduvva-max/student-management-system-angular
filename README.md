@@ -44,7 +44,3 @@ Paths above are relative to `src/app/`; filenames may vary by Angular version.
 ## Testing and Submission
 
 Verify adding, searching, editing, deleting, validation, empty states and responsive layout.
-
-**Submission includes:** GitHub source-code link, screenshots of the student list, form and search results, and a 3–5 minute demonstration if requested.
-
-> **Note:** This README describes the assignment's intended functionality. Confirm implemented features and add your repository link and screenshots before submission.
