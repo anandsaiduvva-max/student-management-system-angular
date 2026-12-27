@@ -1,0 +1,200 @@
+
+.delete-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.delete-container h2 {
+  color: #243653;
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+.search-card,
+.student-card,
+.confirmation-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e8edf3;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+  max-width: 750px;
+  box-sizing: border-box;
+}
+
+.search-card h3,
+.student-card h3,
+.confirmation-card h3 {
+  color: #243653;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.search-row {
+  display: flex;
+  align-items: end;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #344054;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.search-btn,
+.delete-btn,
+.confirm-btn,
+.cancel-btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-btn {
+  background: #243653;
+  color: white;
+  white-space: nowrap;
+}
+
+.student-card p {
+  padding: 11px 0;
+  border-bottom: 1px solid #f0f2f5;
+  color: #475467;
+  overflow-wrap: anywhere;
+}
+
+.student-card strong {
+  display: inline-block;
+  width: 90px;
+  color: #243653;
+}
+
+.delete-btn,
+.confirm-btn {
+  background: #dc3545;
+  color: white;
+  margin-top: 15px;
+}
+
+.delete-btn:hover,
+.confirm-btn:hover {
+  background: #b52b38;
+}
+
+.cancel-btn {
+  background: #e9edf2;
+  color: #243653;
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.error-message,
+.success-message {
+  max-width: 750px;
+  padding: 13px 16px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+.error-message {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+.success-message {
+  background: #eaf7ee;
+  color: #218044;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .delete-container {
+    padding: 18px;
+  }
+
+  .search-card,
+  .student-card,
+  .confirmation-card {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .delete-container {
+    padding: 12px;
+  }
+
+  .delete-container h2 {
+    font-size: 22px;
+  }
+
+  .search-card,
+  .student-card,
+  .confirmation-card {
+    padding: 16px;
+  }
+
+  .search-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-btn,
+  .delete-btn {
+    width: 100%;
+  }
+
+  .confirmation-actions {
+    flex-direction: column;
+  }
+
+  .confirmation-actions button {
+    width: 100%;
+  }
+}
+.success-message {
+  background: #e8f8ee;
+  color: #187a3d;
+  border: 1px solid #a8dfba;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.error-message {
+  background: #fdecec;
+  color: #c62828;
+  border: 1px solid #f5b5b5;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}

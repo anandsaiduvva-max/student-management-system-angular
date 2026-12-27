@@ -1,0 +1,39 @@
+<div class="container">
+
+  <h2>Add New Student</h2>
+
+  <form [formGroup]="studentForm">
+
+    <label>Student Name</label>
+    <input type="text" formControlName="name">
+
+    <label>Age</label>
+    <input type="number" formControlName="age">
+
+    <label>Gender</label>
+    <select formControlName="gender">
+      <option value="">Select Gender</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label>Course</label>
+    <input type="text" formControlName="course">
+
+    <label>Email</label>
+    <input type="email" formControlName="email">
+
+    <label>Phone</label>
+    <input type="text" formControlName="phone">
+
+    <label>Marks</label>
+    <input type="number" formControlName="marks">
+
+    <button type="button" (click)="addStudent()">
+  Add Student
+</button>
+
+  </form>
+
+</div>

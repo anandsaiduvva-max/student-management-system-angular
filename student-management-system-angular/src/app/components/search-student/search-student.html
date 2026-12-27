@@ -1,0 +1,44 @@
+<div class="search-container">
+
+  <h2>Search Student</h2>
+
+  <div class="search-card">
+
+    <label>Enter Student ID</label>
+
+    <input
+      type="number"
+      [(ngModel)]="studentId"
+      placeholder="Enter Student ID"
+    />
+
+    <button (click)="searchStudent()">
+      Search Student
+    </button>
+
+    @if (errorMessage) {
+      <p class="error">{{ errorMessage }}</p>
+    }
+
+  </div>
+
+  @if (student) {
+
+    <div class="student-details">
+
+      <h3>Student Details</h3>
+
+      <p><strong>ID:</strong> {{ student.id }}</p>
+      <p><strong>Name:</strong> {{ student.name }}</p>
+      <p><strong>Age:</strong> {{ student.age }}</p>
+      <p><strong>Gender:</strong> {{ student.gender }}</p>
+      <p><strong>Course:</strong> {{ student.course }}</p>
+      <p><strong>Email:</strong> {{ student.email }}</p>
+      <p><strong>Phone:</strong> {{ student.phone }}</p>
+      <p><strong>Marks:</strong> {{ student.marks }}</p>
+
+    </div>
+
+  }
+
+</div>

@@ -1,0 +1,166 @@
+
+.update-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.update-container h2 {
+  color: #243653;
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+.search-card,
+.form-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e8edf3;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+
+.search-card {
+  max-width: 750px;
+}
+
+.search-card h3,
+.form-card h3 {
+  color: #243653;
+  margin: 0 0 22px;
+}
+
+.search-row {
+  display: flex;
+  align-items: end;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 7px;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #3768b1;
+  box-shadow: 0 0 0 3px rgba(55,104,177,0.12);
+}
+
+.search-btn,
+.update-btn {
+  border: none;
+  background: #243653;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.search-btn {
+  white-space: nowrap;
+}
+
+.search-btn:hover,
+.update-btn:hover {
+  background: #36547d;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.error-message,
+.success-message {
+  max-width: 750px;
+  padding: 13px 16px;
+  border-radius: 7px;
+  margin: 15px 0;
+  box-sizing: border-box;
+}
+
+.error-message {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+.success-message {
+  background: #eaf7ee;
+  color: #218044;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .update-container {
+    padding: 18px;
+  }
+
+  .form-grid {
+    gap: 18px;
+  }
+
+  .search-card,
+  .form-card {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .update-container {
+    padding: 12px;
+  }
+
+  .update-container h2 {
+    font-size: 22px;
+  }
+
+  .search-card,
+  .form-card {
+    padding: 16px;
+  }
+
+  .search-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-btn,
+  .update-btn {
+    width: 100%;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

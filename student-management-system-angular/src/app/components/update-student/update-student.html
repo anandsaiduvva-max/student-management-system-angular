@@ -1,0 +1,114 @@
+
+<div class="update-container">
+
+  <h2>Update Student</h2>
+
+  <!-- Search Student -->
+  <div class="search-card">
+
+    <h3>Find Student</h3>
+
+    <div class="search-row">
+
+      <div class="form-group">
+        <label>Student ID</label>
+
+        <input
+          type="number"
+          [(ngModel)]="studentId"
+          placeholder="Enter Student ID"
+        />
+      </div>
+
+      <button
+        type="button"
+        class="search-btn"
+        (click)="searchStudent()">
+        Search Student
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Error Message -->
+  @if (errorMessage) {
+    <div class="error-message">
+      {{ errorMessage }}
+    </div>
+  }
+
+  <!-- Success Message -->
+  @if (successMessage) {
+    <div class="success-message">
+      {{ successMessage }}
+    </div>
+  }
+
+  <!-- Student Form -->
+  @if (studentFound) {
+
+    <div class="form-card">
+
+      <h3>Edit Student Details</h3>
+
+      <form [formGroup]="studentForm">
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label>Student Name</label>
+            <input type="text" formControlName="name">
+          </div>
+
+          <div class="form-group">
+            <label>Age</label>
+            <input type="number" formControlName="age">
+          </div>
+
+          <div class="form-group">
+            <label>Gender</label>
+            <select formControlName="gender">
+              <option value="">Select Gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Course</label>
+            <input type="text" formControlName="course">
+          </div>
+
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" formControlName="email">
+          </div>
+
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="text" formControlName="phone">
+          </div>
+
+          <div class="form-group">
+            <label>Marks</label>
+            <input type="number" formControlName="marks">
+          </div>
+
+        </div>
+
+        <button
+          type="button"
+          class="update-btn"
+          (click)="updateStudent()">
+          Update Student
+        </button>
+
+      </form>
+
+    </div>
+
+  }
+
+</div>

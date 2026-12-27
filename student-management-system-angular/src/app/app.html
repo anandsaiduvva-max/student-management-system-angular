@@ -1,0 +1,65 @@
+<div class="app-container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      <h2>SMS</h2>
+      <p>Student Management</p>
+    </div>
+
+    <div class="menu-title">MAIN MENU</div>
+
+    <nav>
+
+      <a routerLink="/dashboard"
+         routerLinkActive="active">
+        <span>▦</span> Dashboard
+      </a>
+
+      <a routerLink="/students"
+         routerLinkActive="active">
+        <span>♙</span> All Students
+      </a>
+
+      <a routerLink="/students/add"
+         routerLinkActive="active">
+        <span>＋</span> Add Student
+      </a>
+      <a routerLink="/students/search"
+   routerLinkActive="active">
+  <span>⌕</span> Search Student
+</a>
+<a routerLink="/students/update" routerLinkActive="active">
+  <span>✎</span> Update Student
+</a>
+<a routerLink="/students/delete" routerLinkActive="active">
+  <span>✖</span> Delete Student
+</a>
+
+    </nav>
+
+    <div class="sidebar-footer">
+      Student Management System
+      <small>Admin Portal</small>
+    </div>
+
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <header class="topbar">
+      <h3>Student Management System</h3>
+      <div class="admin">Administrator</div>
+    </header>
+
+    <section class="page-content">
+
+      <router-outlet></router-outlet>
+
+    </section>
+
+  </main>
+
+</div>

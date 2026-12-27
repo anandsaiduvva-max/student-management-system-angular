@@ -1,0 +1,64 @@
+/* Main Container */
+.container {
+    width: 95%;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Heading */
+h2 {
+    text-align: center;
+    color: #243b64;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* Section Heading */
+h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+th {
+    background-color: #243b64;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+/* Table Cells */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* Alternate Row Colors */
+tbody tr:nth-child(even) {
+    background-color: #f5f7fb;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background-color: #e8f0fe;
+}
+
+/* Responsive Table */
+@media screen and (max-width: 900px) {
+    .container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 850px;
+    }
+}

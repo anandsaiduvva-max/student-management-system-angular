@@ -1,0 +1,160 @@
+
+/* Main page */
+.search-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.search-container h2 {
+  color: #243653;
+  font-size: 26px;
+  margin: 0 0 24px;
+  font-weight: 600;
+}
+
+/* Search card */
+.search-card {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e8edf3;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.search-card label {
+  display: block;
+  margin-bottom: 10px;
+  color: #344054;
+  font-weight: 600;
+}
+
+.search-card input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #d0d5dd;
+  border-radius: 7px;
+  font-size: 15px;
+  margin-bottom: 18px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.search-card input:focus {
+  border-color: #3768b1;
+  box-shadow: 0 0 0 3px rgba(55, 104, 177, 0.12);
+}
+
+.search-card button {
+  background: #243653;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.search-card button:hover {
+  background: #36547d;
+}
+
+/* Error message */
+.error {
+  color: #dc3545;
+  margin: 15px 0 0;
+  font-size: 14px;
+}
+
+/* Student details */
+.student-details {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e8edf3;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.student-details h3 {
+  color: #243653;
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.student-details p {
+  color: #475467;
+  padding: 12px 0;
+  margin: 0;
+  border-bottom: 1px solid #f0f2f5;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+
+.student-details strong {
+  display: inline-block;
+  width: 100px;
+  color: #243653;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .search-container {
+    padding: 18px;
+  }
+
+  .search-container h2 {
+    font-size: 23px;
+  }
+
+  .search-card,
+  .student-details {
+    max-width: 100%;
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .search-container {
+    padding: 12px;
+  }
+
+  .search-container h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+  }
+
+  .search-card,
+  .student-details {
+    padding: 16px;
+    border-radius: 9px;
+  }
+
+  .search-card button {
+    width: 100%;
+    padding: 13px;
+  }
+
+  .student-details p {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .student-details strong {
+    width: 85px;
+  }
+}

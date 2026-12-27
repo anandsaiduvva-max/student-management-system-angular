@@ -1,0 +1,104 @@
+
+<div class="delete-container">
+
+  <h2>Delete Student</h2>
+
+  <div class="search-card">
+
+    <h3>Find Student</h3>
+
+    <div class="search-row">
+
+      <div class="form-group">
+        <label>Student ID</label>
+
+        <input
+          type="number"
+          [(ngModel)]="studentId"
+          placeholder="Enter Student ID"
+        />
+      </div>
+
+      <button
+        class="search-btn"
+        type="button"
+        (click)="searchStudent()">
+        Search Student
+      </button>
+
+    </div>
+
+  </div>
+
+  @if (errorMessage) {
+    <div class="error-message">
+      {{ errorMessage }}
+    </div>
+  }
+
+  @if (successMessage) {
+    <div class="success-message">
+      {{ successMessage }}
+    </div>
+  }
+
+ @if (student) {
+
+  <div class="student-card">
+
+    <h3>Student Details</h3>
+
+    <p><strong>ID:</strong> {{ student.id }}</p>
+    <p><strong>Name:</strong> {{ student.name }}</p>
+    <p><strong>Age:</strong> {{ student.age }}</p>
+    <p><strong>Gender:</strong> {{ student.gender }}</p>
+    <p><strong>Course:</strong> {{ student.course }}</p>
+    <p><strong>Email:</strong> {{ student.email }}</p>
+    <p><strong>Phone:</strong> {{ student.phone }}</p>
+    <p><strong>Marks:</strong> {{ student.marks }}</p>
+
+    <button
+      class="delete-btn"
+      type="button"
+      (click)="showConfirmation()">
+      Delete Student
+    </button>
+
+  </div>
+
+}
+
+  @if (confirmDelete) {
+
+    <div class="confirmation-card">
+
+      <h3>Confirm Deletion</h3>
+
+      <p>
+        Are you sure you want to delete
+        <strong>{{ student?.name }}</strong>?
+      </p>
+
+      <div class="confirmation-actions">
+
+        <button
+          class="confirm-btn"
+          type="button"
+          (click)="deleteStudent()">
+          Yes, Delete
+        </button>
+
+        <button
+          class="cancel-btn"
+          type="button"
+          (click)="cancelDelete()">
+          Cancel
+        </button>
+
+      </div>
+
+    </div>
+
+  }
+
+</div>
